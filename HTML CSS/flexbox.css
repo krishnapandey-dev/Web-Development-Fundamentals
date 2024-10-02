@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+
+}
+div{
+    height: 50px;
+    width: 200px;
+    border: 2px solid black;
+}
+#Container{
+    width: 800px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* justify-content: space-around; */
+    align-items: center;
+    /* flex-wrap: wrap; */
+    /* align-content: center; */
+}
+#box1{
+    background-color: rgb(234, 78, 78);
+}
+#box2{
+    background-color: rgb(131, 131, 230);
+    /* align-self: flex-end; */
+    flex-shrink: 2;
+}
+#box3{
+    background-color: rgb(99, 217, 99);
+   flex-shrink: 1;
+}
+#box4{
+    background-color: rgb(228, 200, 90);
+    flex-grow: 2;
+}
+#box5{
+    background-color: rgb(225, 109, 225);
+}

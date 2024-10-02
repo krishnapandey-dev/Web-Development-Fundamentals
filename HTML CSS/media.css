@@ -1,0 +1,73 @@
+/* ===== BASE STYLES (DESKTOP FIRST) ===== */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.header,
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.container {
+  display: flex;
+  min-height: 300px;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #ddd;
+  padding: 15px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+}
+
+.card {
+  flex: 1;
+  background-color: #bbb;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== MEDIA QUERY (TABLET & MOBILE) ===== */
+
+@media (max-width: 500px) {
+  .container {
+    flex-direction: column;
+    background-color: aquamarine;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+}
+/* max-width: 768px
+0px ------------- 768px | styles apply
+768px ------------ ∞    | styles stop */
+
+/* @media (min-width: 1024px) 
+0px ------------ 1024px | styles OFF
+1024px --------- ∞     | styles apply */
+
+/* @media (min-width: 768px) and (max-width: 1024px) { }
+0 ---- 768px | OFF
+768px ---- 1024px | ON
+1024px ---- ∞ | OFF*/
+
+/* @media (768px <= width <= 1024px) { } */
+
+
+
